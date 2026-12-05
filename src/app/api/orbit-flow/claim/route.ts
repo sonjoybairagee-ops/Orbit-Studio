@@ -4,6 +4,11 @@ import { saveOrbitFlowClaim } from "@/lib/orbitFlowClaims";
 export const dynamic = "force-dynamic";
 
 export async function POST(req: NextRequest) {
+  return NextResponse.json(
+    { error: "The Orbit Flow giveaway campaign has ended." },
+    { status: 410 }
+  );
+
   try {
     const body = await req.json().catch(() => ({}));
     const { fullName, email, socialShareUrl } = body;
