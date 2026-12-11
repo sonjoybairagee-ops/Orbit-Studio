@@ -32,6 +32,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ["/pricing", 0.85, "weekly"],
     ["/tutorials", 0.8, "weekly"],
     ["/about", 0.75, "monthly"],
+    ["/careers", 0.8, "weekly"],
     ["/contact", 0.7, "monthly"],
     ["/login", 0.4, "yearly"],
     ["/signup", 0.5, "yearly"],

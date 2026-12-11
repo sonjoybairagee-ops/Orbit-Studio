@@ -231,8 +231,7 @@ const DEFAULT_CATEGORY_STYLE = {
   badgeText: "text-[#3cff5f]",
 };
 
-const ADS_DIRECT_LINK =
-  process.env.NEXT_PUBLIC_ADS_DIRECT_LINK || "https://uplcm.com/4/12334917";
+const ADS_DIRECT_LINK = "https://asiafilm.org/4/30fb44040e3f1125e8b227ef1e8d8098";
 
 export default function ToolCard({ tool }: ToolCardProps) {
   const handleToolClick = () => {

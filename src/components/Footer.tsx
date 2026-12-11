@@ -74,6 +74,12 @@ export function Footer() {
           </b>
           <div className="muted mt-3 grid gap-2">
             <Link href="/about">About Us</Link>
+            <Link href="/careers" className="inline-flex items-center gap-1.5 text-white hover:text-[#45c66d]">
+              <span>Careers</span>
+              <span className="rounded-full bg-[#45c66d]/15 px-1.5 py-0.5 text-[10px] font-bold text-[#45c66d] border border-[#45c66d]/30">
+                Hiring
+              </span>
+            </Link>
             <Link href="/terms">Terms of Service</Link>
             <Link href="/privacy">Privacy Policy</Link>
             <Link href="/refund">Refund Policy</Link>
